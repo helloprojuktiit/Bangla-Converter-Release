@@ -6,7 +6,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows)
 ![Mode](https://img.shields.io/badge/Mode-100%25%20Offline-success?style=for-the-badge)
 ![GitHub all releases](https://img.shields.io/github/downloads/helloprojuktiit/Bangla-Converter-Release/total?style=for-the-badge&color=orange)
-<img width="800" height="840" alt="Bangla Converter" src="https://github.com/user-attachments/assets/f59e2f64-0183-4aa2-a08d-a7a94d038d08" />
+
 
 ---
 
@@ -23,12 +23,13 @@
 
 ## 📥 ডাউনলোড ও ইনস্টল করার নিয়ম
 
-১. ওপরের সবুজ **Download** বাটনে অথবা ডান পাশের **[Releases](https://github.com/helloprojuktiit/Bangla-Converter-Release/releases)** সেকশনে ক্লিক করুন।  
+১. ওপরের সবুজ **Download** বাটনে অথবা ডান পাশের **[Releases](https://github.com/helloprojuktiit/Bangla-Converter-Release/releases)** সেকশনে ক্লিক করুন। 
+অথবা এই লিংক (https://helloprojuktiit.github.io/Bangla-Converter-Release/) এ গিয়ে download বাটনে click করে ডাউনলোড করুন। 
 ২. **`Bangla Converter Setup 1.0.1.exe`** ফাইলটি ডাউনলোড করুন (কোনো অ্যাকাউন্ট বা লগইনের প্রয়োজন নেই)।  
 ৩. ডাউনলোড শেষে ফাইলটিতে ডাবল-ক্লিক করে সাধারণ সফটওয়্যারের মতো ইনস্টল করুন।  
 ৪. ডেস্কটপ শর্টকাট থেকে **Bangla Converter** চালু করুন।
 
-*(বি.দ্র.: প্রথমবার ইনস্টল করার সময় Windows SmartScreen পপ-আপ এলে **"More info"** ক্লিক করে **"Run anyway"** চাপুন।)*
+*(বি.দ্র.: ইনস্টল করার সময় অবশ্য ই ইন্টারনেট সংযোগ থাকতে হবে। প্রথমবার ইনস্টল করার সময় Windows SmartScreen পপ-আপ এলে **"More info"** ক্লিক করে **"Run anyway"** চাপুন।)*
 
 ---
 
@@ -36,9 +37,9 @@
 
 * ** অপারেটিং সিস্টেম:** Windows 10 বা Windows 11 (64-bit)
 * ** র‍্যাম (RAM):** ন্যূনতম ২ জিবি (৪ জিবি হলে ভালো)
-* ** ইন্টারনেট:** প্রয়োজন নেই (সম্পূর্ণ অফলাইন)
-* ** এই ফ্রি ভার্সন টি ৩দিন চলবে (সম্পূর্ণ অফলাইন)
-
+* ** ইন্টারনেট:** প্রয়োজন নেই (শুধু মাত্র ইনস্টল করার সময় ইন্টারনেট লাগবে।)
+* ** এই ফ্রি ভার্সন টি ৭ দিন চলবে (সম্পূর্ণ অফলাইন)
+তা ছাড়া আমাদের ৩ টি প্যাকেজ আছে। ১ বছর, ৩ বছর এবং ৫ বছর। নীচের WhatsApp নাম্বার এ যোগাযোগ করুন । 
 
 ---
 
