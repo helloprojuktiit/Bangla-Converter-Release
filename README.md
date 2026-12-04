@@ -2,7 +2,7 @@
 
 **বিজয় (Bijoy ANSI) থেকে ইউনিকোড (Unicode)** এবং **ইউনিকোড থেকে বিজয়**—উভয় দিকে শতভাগ নির্ভুল, দ্রুতগতির এবং অফলাইন বাংলা টেক্সট ও ডকুমেন্ট কনভার্টার সফটওয়্যার।
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Bangla%20Converter%20v1.0.0%20(.exe)-006a4e?style=for-the-badge&logo=windows)](https://github.com/helloprojuktiit/Bangla-Converter-Release/releases/latest)
+[![Download Latest Release](https://img.shields.io/badge/Download-Bangla%20Converter%20Setup%20v1.0.0%20(.exe)-006a4e?style=for-the-badge&logo=windows)](https://github.com/helloprojuktiit/Bangla-Converter-Release/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows)
 ![Mode](https://img.shields.io/badge/Mode-100%25%20Offline-success?style=for-the-badge)
 ![GitHub all releases](https://img.shields.io/github/downloads/helloprojuktiit/Bangla-Converter-Release/total?style=for-the-badge&color=orange)
@@ -23,8 +23,7 @@
 
 ## 📥 ডাউনলোড ও ইনস্টল করার নিয়ম
 
-১. ওপরের সবুজ **Download** বাটনে অথবা ডান পাশের **[Releases](https://github.com/helloprojuktiit/Bangla-Converter-Release/releases)** সেকশনে ক্লিক করুন। 
-অথবা এই লিংক (https://helloprojuktiit.github.io/Bangla-Converter-Release/) এ গিয়ে download বাটনে click করে ডাউনলোড করুন। 
+১. ওপরের সবুজ **Download** বাটনে অথবা ডান পাশের **[Releases](https://github.com/helloprojuktiit/Bangla-Converter-Release/releases)** সেকশনে ক্লিক করুন।  
 ২. **`Bangla Converter Setup 1.0.1.exe`** ফাইলটি ডাউনলোড করুন (কোনো অ্যাকাউন্ট বা লগইনের প্রয়োজন নেই)।  
 ৩. ডাউনলোড শেষে ফাইলটিতে ডাবল-ক্লিক করে সাধারণ সফটওয়্যারের মতো ইনস্টল করুন।  
 ৪. ডেস্কটপ শর্টকাট থেকে **Bangla Converter** চালু করুন।
