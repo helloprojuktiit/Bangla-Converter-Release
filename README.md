@@ -2,7 +2,7 @@
 
 **বিজয় (Bijoy ANSI) থেকে ইউনিকোড (Unicode)** এবং **ইউনিকোড থেকে বিজয়**—উভয় দিকে শতভাগ নির্ভুল, দ্রুতগতির এবং অফলাইন বাংলা টেক্সট ও ডকুমেন্ট কনভার্টার সফটওয়্যার।
 
-[![Download Latest Release](https://img.shields.io/badge/Download-Bangla%20Converter%20Setup%20v1.0.0%20(.exe)-006a4e?style=for-the-badge&logo=windows)](https://github.com/helloprojuktiit/Bangla-Converter-Release/releases/latest)
+[![Download Latest Release](https://img.shields.io/badge/Download-Bangla%20Converter%20Setup%20v1.0.1%20(.exe)-006a4e?style=for-the-badge&logo=windows)](https://github.com/helloprojuktiit/Bangla-Converter-Release/releases/latest)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows)
 ![Mode](https://img.shields.io/badge/Mode-100%25%20Offline-success?style=for-the-badge)
 ![GitHub all releases](https://img.shields.io/github/downloads/helloprojuktiit/Bangla-Converter-Release/total?style=for-the-badge&color=orange)
