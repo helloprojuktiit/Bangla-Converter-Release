@@ -28,6 +28,8 @@
 ৩. ডাউনলোড শেষে ফাইলটিতে ডাবল-ক্লিক করে সাধারণ সফটওয়্যারের মতো ইনস্টল করুন।  
 ৪. ডেস্কটপ শর্টকাট থেকে **Bangla Converter** চালু করুন।
 
+অথবা সরাসরি ডাউনলোড করুন এই [লিংক](https://helloprojuktiit.github.io/Bangla-Converter-Release/) থেকে
+
 *(বি.দ্র.: ইনস্টল করার সময় অবশ্য ই ইন্টারনেট সংযোগ থাকতে হবে। প্রথমবার ইনস্টল করার সময় Windows SmartScreen পপ-আপ এলে **"More info"** ক্লিক করে **"Run anyway"** চাপুন।)*
 
 ---
@@ -45,5 +47,7 @@
 ## 👨‍💻 ডেভেলপার তথ্য (Developer)
 
 * **Developed by:** Arif Ahmed  
-* **Powered by:** Projuktiit (2026)  
+* **Powered by:** Projukti It (2026)
+* **Facebook Page** [প্রযুক্তি আইটি](https://www.facebook.com/helloprojuktiit)
+* **Facebook Support Group** [Software & Apps Makers & Users](https://www.facebook.com/groups/softwareappsmakers)
 * **লাইসেন্স ও যোগাযোগ:** সফটওয়্যারটির পূর্ণ সংস্করণ বা যেকোনো কারিগরি সহায়তার জন্য যোগাযোগ(Message) করুন +8801610224867(WhatsApp)।
