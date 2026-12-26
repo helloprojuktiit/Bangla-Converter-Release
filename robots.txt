@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://helloprojuktiit.github.io/Bangla-Converter-Release/sitemap.xml
